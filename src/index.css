@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+/* Paleta via variáveis: tema escuro padrão, claro opcional. */
+:root,
+[data-theme='dark'] {
+  --bg: #0e1318;
+  --surface: #151c23;
+  --surface-2: #1b232c;
+  --line: #26303b;
+  --text: #e5e9ee;
+  --muted: #8a95a3;
+  --faint: #5d6875;
+  --accent: #6fcf97;
+  --accent-strong: #58bd84;
+  --accent-soft: rgba(111, 207, 151, 0.12);
+  --accent-ink: #0c1a12;
+  --warm: #d9b77a;
+  color-scheme: dark;
+}
+[data-theme='light'] {
+  --bg: #f3f4f1;
+  --surface: #ffffff;
+  --surface-2: #f6f7f5;
+  --line: #e1e4df;
+  --text: #1a2028;
+  --muted: #5f6b77;
+  --faint: #98a1aa;
+  --accent: #2f9e63;
+  --accent-strong: #268853;
+  --accent-soft: rgba(47, 158, 99, 0.1);
+  --accent-ink: #ffffff;
+  --warm: #a77a2a;
+  color-scheme: light;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-ink: var(--accent-ink);
+  --color-warm: var(--warm);
+  --font-sans: 'Segoe UI Variable Text', 'Segoe UI Variable', 'Segoe UI', system-ui, sans-serif;
+  --font-display: 'Segoe UI Variable Display', 'Segoe UI Variable', 'Segoe UI', system-ui, sans-serif;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+input,
+textarea {
+  user-select: text;
+}
+::selection {
+  background: var(--accent-soft);
+}
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+input:focus-visible,
+textarea:focus-visible {
+  outline: none;
+}
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--line);
+  border-radius: 10px;
+  border: 3px solid var(--bg);
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: none; }
+}
+.animate-in {
+  animation: fade-in 140ms ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  .animate-in { animation: none; }
+}
+
+/* Campo de data/hora nativo combinando com o tema. */
+input[type='date'],
+input[type='time'] {
+  font-family: inherit;
+}
+input[type='date']::-webkit-calendar-picker-indicator,
+input[type='time']::-webkit-calendar-picker-indicator {
+  filter: var(--picker-filter, invert(0.7));
+  cursor: pointer;
+}
+[data-theme='light'] input::-webkit-calendar-picker-indicator {
+  --picker-filter: invert(0.3);
+}

@@ -1,0 +1,59 @@
+﻿JUST DO IT — Licença de Uso Não Comercial
+Versão 1.0
+
+Copyright (c) 2026 Bryan (github.com/vbryanreis). Todos os direitos reservados.
+
+O software JUST DO IT, incluindo seu código-fonte, executáveis, instaladores,
+nome, marca, ícone, textos e elementos visuais (o "Software"), é protegido pela
+Lei nº 9.610/1998 (Lei de Direitos Autorais) e pela Lei nº 9.609/1998 (Lei do
+Software). Esta licença concede apenas os direitos descritos abaixo; qualquer
+direito não concedido expressamente permanece reservado ao autor.
+
+1. O QUE É PERMITIDO
+   Desde que respeitadas as condições desta licença, qualquer pessoa pode,
+   gratuitamente:
+   a) baixar, instalar e usar o Software para fins pessoais, educacionais ou
+      de estudo;
+   b) ler e estudar o código-fonte publicado;
+   c) modificar o Software exclusivamente para uso próprio, sem distribuir a
+      versão modificada.
+
+2. O QUE É PROIBIDO
+   Sem autorização prévia e por escrito do autor, é proibido:
+   a) vender, alugar, licenciar, sublicenciar ou de qualquer forma
+      comercializar o Software, no todo ou em parte;
+   b) usar o Software, ou partes dele, em produto, serviço, plataforma ou
+      atividade com finalidade comercial ou que gere receita, direta ou
+      indiretamente (incluindo cobrança de acesso, assinatura, anúncios ou
+      distribuição paga);
+   c) distribuir, publicar ou disponibilizar versões modificadas ou trabalhos
+      derivados do Software;
+   d) remover ou alterar avisos de direitos autorais, esta licença ou a
+      identificação do autor;
+   e) usar o nome "JUST DO IT" deste projeto, seu ícone ou sua identidade
+      visual para identificar outro produto.
+
+3. COMPARTILHAMENTO
+   É permitido compartilhar cópias não modificadas do Software apenas de forma
+   gratuita, acompanhadas deste arquivo de licença e com crédito ao autor,
+   preferencialmente indicando o repositório oficial:
+   https://github.com/vbryanreis/just-do-it
+
+4. CONTRIBUIÇÕES
+   Sugestões ou contribuições enviadas ao repositório oficial podem ser
+   incorporadas ao Software pelo autor, que passa a poder utilizá-las sob esta
+   mesma licença ou outra de sua escolha.
+
+5. AUSÊNCIA DE GARANTIA
+   O Software é fornecido "no estado em que se encontra", sem garantias de
+   qualquer tipo, expressas ou implícitas. O autor não se responsabiliza por
+   perdas de dados, danos ou prejuízos decorrentes do uso ou da
+   impossibilidade de uso do Software. Faça backups regularmente.
+
+6. ENCERRAMENTO
+   O descumprimento de qualquer condição desta licença encerra automaticamente
+   os direitos por ela concedidos, sem prejuízo das medidas legais cabíveis.
+
+7. AUTORIZAÇÕES ESPECIAIS
+   Pedidos de uso comercial ou de outros usos não previstos aqui devem ser
+   feitos ao autor pelo repositório oficial.

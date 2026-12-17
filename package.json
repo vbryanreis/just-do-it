@@ -1,0 +1,68 @@
+{
+  "name": "just-do-it",
+  "productName": "JUST DO IT",
+  "version": "1.1.0",
+  "description": "Menos pensamento, mais ação. Agenda e tarefas anti-procrastinação.",
+  "author": "Bryan",
+  "private": true,
+  "main": "electron/main.cjs",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "app": "concurrently -k \"vite --port 5199 --strictPort\" \"wait-on tcp:5199 && cross-env JDI_DEV_URL=http://localhost:5199 electron .\"",
+    "build": "tsc --noEmit && vite build",
+    "start": "npm run build && electron .",
+    "test": "vitest run",
+    "dist": "npm run build && electron-builder --win"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "concurrently": "^10.1.0",
+    "cross-env": "^10.1.0",
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0",
+    "lucide-react": "^1.92.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2",
+    "wait-on": "^9.5.1"
+  },
+  "build": {
+    "appId": "com.bryan.justdoit",
+    "productName": "JUST DO IT",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist/**",
+      "electron/**",
+      "package.json"
+    ],
+    "win": {
+      "icon": "build/icon.png",
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "JUST DO IT",
+      "artifactName": "JUST-DO-IT-Setup-${version}.${ext}"
+    },
+    "portable": {
+      "artifactName": "JUST-DO-IT-Portatil-${version}.${ext}"
+    }
+  }
+}

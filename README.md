@@ -5,10 +5,10 @@ Offline, sem conta, sem assinatura. Tudo fica salvo no seu computador.
 
 ## Usar no dia a dia
 
-1. Rode `release\JUST-DO-IT-Setup-1.1.0.exe` uma vez (instala no seu usuário, cria atalho na Área de Trabalho e no Menu Iniciar).
+1. Rode `release\JUST-DO-IT-Setup-1.1.1.exe` uma vez (instala no seu usuário, cria atalho na Área de Trabalho e no Menu Iniciar).
 2. Abra pelo atalho **JUST DO IT**. Não precisa de terminal nem internet.
 
-Prefere sem instalar? Use `release\JUST-DO-IT-Portatil-1.1.0.exe` (abre direto; um pouco mais lento para iniciar).
+Prefere sem instalar? Use `release\JUST-DO-IT-Portatil-1.1.1.exe` (abre direto; um pouco mais lento para iniciar).
 
 ### Atalhos
 
@@ -55,3 +55,9 @@ node tests/e2e/restart.mjs "release/win-unpacked/JUST DO IT.exe"   # teste no ex
   - `lib/types.ts` modelo · `lib/logic.ts` regras (1+1+1, níveis do dia, recuperação) · `lib/store.ts` estado + salvamento automático · `lib/validate.ts` normalização/backup · `lib/date.ts` datas locais pt-BR.
   - `views/` as três telas · `components/` peças reutilizáveis (cartão de missão, editor, temporizador, recuperação…).
 - **Armazenamento**: um JSON local em vez de SQLite — o volume de dados é pequeno, não exige compilação nativa e o backup é o próprio arquivo legível.
+
+## Licença
+
+Copyright (c) 2026 Bryan ([vbryanreis](https://github.com/vbryanreis)). Todos os direitos reservados.
+
+Uso pessoal e gratuito permitido. **É proibido vender ou comercializar** o software, usá-lo em atividade com fins lucrativos ou distribuir versões modificadas. Veja os termos completos em [LICENSE.txt](LICENSE.txt).

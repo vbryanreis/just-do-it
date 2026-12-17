@@ -2,6 +2,10 @@
 
 Formato: [SemVer](https://semver.org/lang/pt-BR/).
 
+## [1.1.1] — 2026-12-17
+
+- Licença de uso não comercial (`LICENSE.txt`): uso pessoal permitido, comercialização e distribuição de versões modificadas proibidas. O instalador agora exibe a licença.
+
 ## [1.1.0] — 2026-12-16
 
 - **Tarefa completa**: novo botão ao lado de *Apenas começar*, com temporizador maior (25 min, 50 min, 1 h, 90 min, 2 h ou personalizado). Lembra a última duração; padrão ajustável nas Configurações.

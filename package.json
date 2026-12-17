@@ -1,7 +1,7 @@
 {
   "name": "just-do-it",
   "productName": "JUST DO IT",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Menos pensamento, mais ação. Agenda e tarefas anti-procrastinação.",
   "author": "Bryan",
   "private": true,
@@ -43,7 +43,8 @@
     "files": [
       "dist/**",
       "electron/**",
-      "package.json"
+      "package.json",
+      "LICENSE.txt"
     ],
     "win": {
       "icon": "build/icon.png",
@@ -59,10 +60,12 @@
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
       "shortcutName": "JUST DO IT",
-      "artifactName": "JUST-DO-IT-Setup-${version}.${ext}"
+      "artifactName": "JUST-DO-IT-Setup-${version}.${ext}",
+      "license": "LICENSE.txt"
     },
     "portable": {
       "artifactName": "JUST-DO-IT-Portatil-${version}.${ext}"
     }
-  }
+  },
+  "license": "SEE LICENSE IN LICENSE.txt"
 }
